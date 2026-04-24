@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA"
+    android:orientation="vertical"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="32dp"
+            android:layout_marginTop="12dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Bienvenido al"
+                    android:textSize="14sp"
+                    android:textAllCaps="true"
+                    android:letterSpacing="0.1"
+                    android:textColor="#757575"
+                    android:fontFamily="sans-serif-medium" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Catálogo De Frutas"
+                    android:textSize="30sp"
+                    android:textColor="#1A1A1A"
+                    android:fontFamily="sans-serif-black"
+                    android:layout_marginTop="-4dp" />
+
+                <View
+                    android:layout_width="60dp"
+                    android:layout_height="4dp"
+                    android:layout_marginTop="8dp"
+                    android:background="#2E7D32" />
+            </LinearLayout>
+
+            <ImageView
+                android:layout_width="45dp"
+                android:layout_height="45dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:src="@drawable/fruta"/>
+        </RelativeLayout>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp"
+            android:backgroundTint="#478EDB"
+            app:strokeWidth="0dp">
+            <ImageButton
+                android:id="@+id/btnManzanas"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/manzanas"
+                android:background="?attr/selectableItemBackground"
+                android:scaleType="centerInside"
+                android:padding="12dp" />
+
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            android:backgroundTint="#478EDB"
+            app:cardElevation="4dp">
+            <ImageButton
+                android:id="@+id/btnBananas"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/bananas"
+                android:background="?attr/selectableItemBackground"
+                android:scaleType="centerInside" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            android:backgroundTint="#478EDB"
+            app:cardElevation="4dp">
+            <ImageButton
+                android:id="@+id/btnCerezas"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/cerezas"
+                android:background="?attr/selectableItemBackground"
+                android:scaleType="centerInside" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            android:backgroundTint="#478EDB"
+            app:cardElevation="4dp">
+            <ImageButton
+                android:id="@+id/btnFrambuesas"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/frambuesas"
+                android:background="?attr/selectableItemBackground"
+                android:scaleType="centerInside" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            android:backgroundTint="#478EDB"
+            app:cardElevation="4dp">
+            <ImageButton
+                android:id="@+id/btnFresas"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/fresas"
+                android:background="?attr/selectableItemBackground"
+                android:scaleType="centerInside" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            android:backgroundTint="#478EDB"
+            app:cardElevation="4dp">
+            <ImageButton
+                android:id="@+id/btnKiwis"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/kiwis"
+                android:background="?attr/selectableItemBackground"
+                android:scaleType="centerInside" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            android:backgroundTint="#478EDB"
+            app:cardElevation="4dp">
+            <ImageButton
+                android:id="@+id/btnMangos"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/mangos"
+                android:background="?attr/selectableItemBackground"
+                android:scaleType="centerInside" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            android:backgroundTint="#478EDB"
+            app:cardElevation="4dp">
+            <ImageButton
+                android:id="@+id/btnMelon"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/melon"
+                android:background="?attr/selectableItemBackground"
+                android:scaleType="centerInside" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            android:backgroundTint="#478EDB"
+            app:cardElevation="4dp">
+            <ImageButton
+                android:id="@+id/btnNaranjas"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/naranjas"
+                android:background="?attr/selectableItemBackground"
+                android:scaleType="centerInside" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            android:backgroundTint="#478EDB"
+            app:cardElevation="4dp">
+            <ImageButton
+                android:id="@+id/btnPera"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/pera"
+                android:background="?attr/selectableItemBackground"
+                android:scaleType="centerInside" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#478EDB"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp">
+            <ImageButton
+                android:id="@+id/btnPina"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/pina"
+                android:background="?attr/selectableItemBackground"
+                android:scaleType="centerInside" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#478EDB"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp">
+            <ImageButton
+                android:id="@+id/btnSandia"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/sandia"
+                android:background="?attr/selectableItemBackground"
+                android:scaleType="centerInside" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            android:backgroundTint="#478EDB"
+            app:cardElevation="4dp">
+            <ImageButton
+                android:id="@+id/btnUvas"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/uvas"
+                android:background="?attr/selectableItemBackground"
+                android:scaleType="centerInside" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            android:backgroundTint="#478EDB"
+            app:cardElevation="4dp">
+            <ImageButton
+                android:id="@+id/btnZarzamora"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/zarzamora"
+                android:background="?attr/selectableItemBackground"
+                android:scaleType="centerInside" />
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+</ScrollView>
